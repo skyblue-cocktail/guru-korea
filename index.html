@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bantuan · Guru Korea</title>
+<link rel="icon" href="./icon.png">
+<style>
+:root { color-scheme: light dark; --page: #F8EFDF; --card: #FFFBF3; --text: #2A2B3D; --soft: #6B5E50; --line: #E6D8C0; --link: #2F4B7C; --leaf: #E5ECDA; }
+@media (prefers-color-scheme: dark) { :root { --page: #14213A; --card: #1F2E4B; --text: #F8EFDF; --soft: #C6BDAE; --line: #37476A; --link: #CAD6E7; --leaf: #294039; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; }
+:lang(ko) { word-break: keep-all; }
+main, header, footer { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 28px; }
+.brand { display: flex; align-items: center; gap: 12px; color: inherit; font-size: 20px; font-weight: 800; text-decoration: none; }
+.brand img { width: 48px; height: 48px; border-radius: 11px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; }
+nav a { padding: 10px 0; }
+a { color: var(--link); }
+a[aria-current] { color: var(--text); font-weight: 700; text-decoration: none; }
+h1 { margin: 20px 0 12px; font-size: 32px; line-height: 1.2; }
+h2 { margin: 36px 0 12px; font-size: 22px; line-height: 1.3; }
+h3 { margin: 0 0 6px; font-size: 17px; line-height: 1.4; }
+p { margin: 0 0 12px; }
+section p:last-child, .card > :last-child { margin-bottom: 0; }
+.card { margin: 16px 0; padding: 20px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); }
+.card section + section { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
+.card section p { color: var(--soft); }
+.leaf { border: 0; background: var(--leaf); }
+.email { font-size: 19px; font-weight: 700; overflow-wrap: anywhere; }
+mark { padding: 2px 8px; border-radius: 6px; background: #F3CE86; color: #2A2B3D; }
+footer { padding-top: 12px; padding-bottom: 48px; color: var(--soft); font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><img src="./icon.png" alt="">Guru Korea</a>
+<nav>
+<a href="index.html" aria-current="page">Bantuan</a>
+<a href="privacy.html">Kebijakan privasi</a>
+</nav>
+</header>
+<main>
+<h1>Bantuan</h1>
+<p>Guru Korea adalah aplikasi belajar bahasa Korea untuk orang Indonesia. Di sini ada jawaban untuk pertanyaan yang sering muncul.</p>
+<h2>Pertanyaan umum</h2>
+<div class="card">
+<section><h3>Suaranya tidak terdengar</h3><p>Naikkan volume iPhone atau iPad saat suara diputar, lalu periksa apakah perangkatmu tersambung ke earphone atau speaker Bluetooth. Suara Korea tetap terdengar walaupun iPhone dalam mode senyap.</p></section>
+<section><h3>Saya tidak bisa merekam suara</h3><p>Buka Pengaturan di perangkatmu, cari Guru Korea, lalu nyalakan Mikrofon. Kamu juga bisa memilih “Lanjut tanpa rekaman” di pelajaran.</p></section>
+<section><h3>Bagaimana cara membuka pelajaran berikutnya?</h3><p>Selesaikan pelajaran sebelumnya sampai langkah terakhir. Setelah itu, pelajaran berikutnya langsung terbuka.</p></section>
+<section><h3>Bagaimana cara mengganti guru, bahasa, atau ukuran huruf?</h3><p>Buka Progres, lalu ketuk ⚙️. Di sana ada “Pilih gurumu”, “Bahasa aplikasi”, dan “Ukuran huruf”.</p></section>
+<section><h3>Apakah aplikasi ini perlu internet?</h3><p>Tidak. Semua pelajaran dan suara sudah ada di dalam aplikasi.</p></section>
+<section><h3>Saya mengganti iPhone. Apakah progres saya ikut pindah?</h3><p>Ya, jika kamu memulihkan perangkat baru dari cadangan iCloud atau komputer, atau memindahkan data langsung dari iPhone lama. Guru Korea tidak memakai akun, jadi progres tidak tersinkron di antara dua perangkat.</p></section>
+<section><h3>Bagaimana cara menghapus progres saya?</h3><p>Buka Progres, lalu pilih “Mulai ulang progres belajar” di bagian bawah. Progres yang sudah dihapus tidak bisa dikembalikan.</p></section>
+<section><h3>Apakah Haneul dan Yuna orang sungguhan?</h3><p>Bukan. Keduanya tokoh rekaan, dan balasannya sudah disiapkan sebelumnya. Suara Koreanya suara sintetis, bukan rekaman penutur asli.</p></section>
+</div>
+<h2 id="contact">Hubungi kami</h2>
+<div class="card leaf">
+<p>Masih ada masalah atau menemukan kalimat yang salah? Kirim email. Tuliskan jenis perangkat, versi iOS, dan apa yang terjadi. Tangkapan layar juga sangat membantu.</p>
+<p class="email"><a href="mailto:kyungryul.kim@gmail.com">kyungryul.kim@gmail.com</a></p>
+</div>
+</main>
+<footer>
+<p>Untuk iPhone dan iPad dengan iOS atau iPadOS 16.4 atau lebih baru.</p>
+<nav>
+<a href="./index.html" lang="id" aria-current="true">Indonesia</a>
+<a href="./en/index.html" lang="en">English</a>
+<a href="./ko/index.html" lang="ko">한국어</a>
+</nav>
+<p>Pengembang: SkyBlue Cocktail · © 2026</p>
+</footer>
+</body>
+</html>
